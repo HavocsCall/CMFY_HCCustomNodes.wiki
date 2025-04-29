@@ -3,7 +3,7 @@ The prompt styler node comes with a folder inside the comfyui_HavocsCall_Custom_
 
 Inside this folder are `json` files outlining different ways to style your prompt. `Example.json` is already there to help guide you.
 
-The styler node will replace `{prompt}` inside the `json` files with your prompt.
+The styler node will replace `{prompt}` inside the `json` files with your prompt. Prompt Styler nodes can be chained together.
 ## Example
 If I have a file called Model.json in the Nodes folder that looks like this:
 ```
